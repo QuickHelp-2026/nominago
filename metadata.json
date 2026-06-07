@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Quick Payments",
+  "description": "Plataforma de Consulta y Gestión de Pagos Adicionales para Logística.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
